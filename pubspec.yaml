@@ -1,0 +1,41 @@
+name: stepora_fit
+description: "Stepora Fit - Cada paso cuenta. Proyecto integrador Fitness App (UPFIM 4TIG1)."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Datos locales
+  shared_preferences: ^2.3.2   # usuarios, perfil, preferencias
+  sqflite: ^2.4.1              # historial de entrenamientos, pasos diarios, logros (RF-06)
+  path: ^1.9.0
+  crypto: ^3.0.5               # contraseña cifrada SHA-256
+
+  # Sensores
+  local_auth: ^3.0.2           # huella digital (RF-01)
+  pedometer: ^4.2.0            # podómetro STEP_COUNTER (RF-02)
+  sensors_plus: ^7.1.1         # acelerómetro y giroscopio (RF-03, RF-04)
+
+  # GPS y mapa (RF-05)
+  geolocator: ^14.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Permisos en tiempo de ejecución (RNF-02)
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
